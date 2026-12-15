@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taha Imran | CS student and software intern candidate in Karachi</title>
+<meta name="description" content="Taha Imran is a BSCS student in Karachi who builds fast in hackathons and has 9+ months of customer-facing sales experience. Open to software internships.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Taha Imran | CS student who builds fast and talks to people">
+<meta property="og:description" content="Hackathon builder, team lead and former sales agent from Karachi. Open to software development internships.">
+<meta name="theme-color" content="#0A0B14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9A%8C%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0A0B14;--surface:#12141F;--ink:#E8ECFF;--mute:#A3A9C7;--line:#272B45;
+  --acc:#00E5FF;--on-acc:#04121A;--chip:#1B1F33;
+  --c1:#FF2E93;--c2:#B6FF3B;--c3:#00E5FF;--c4:#8B5CF6;
+  --display:"Orbitron","Arial Black","Impact",system-ui,sans-serif;
+  --body:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color-scheme:dark;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+/* Nexus Gaming is dark by default; the Theme button switches to this light variant */
+:root[data-theme="light"]{
+  --bg:#EEF0F8;--surface:#FFFFFF;--ink:#0B0D1A;--mute:#444A66;--line:#CCD1E6;
+  --acc:#006B7D;--on-acc:#FFFFFF;--chip:#E0E5F5;color-scheme:light;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{height:auto;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background-color:var(--bg);background-image:linear-gradient(color-mix(in srgb,var(--c3) 6%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--c3) 6%,transparent) 1px,transparent 1px);background-size:44px 44px;color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--c2);outline-offset:3px;border-radius:4px}
+.wrap{width:min(100% - 2.5rem,62rem);margin-inline:auto}
+h1,h2,h3{margin:0;line-height:1.1}
+h2{font:800 clamp(1.4rem,4.5vw,2rem)/1.15 var(--display);margin-bottom:1.5rem}
+h3{font-size:1.2rem;font-weight:700}
+p{margin:0 0 1rem}
+section{padding:4rem 0}
+
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.5rem}
+.brand{font:400 1.1rem var(--display);color:var(--ink);text-decoration:none}
+.nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav ul a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem;padding:.5rem 0}
+.nav ul a:hover{color:var(--acc)}
+.stripe{height:3px;background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3),var(--c4));box-shadow:0 0 14px var(--c3)}
+#theme{font:inherit;font-size:.85rem;background:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:.3rem .8rem;cursor:pointer;min-height:2.25rem}
+
+
+.hero{padding:3rem 0 4rem}
+.hero .wrap{display:grid;gap:2.5rem;align-items:center}
+@media (min-width:820px){.hero .wrap{grid-template-columns:1.25fr 1fr}}
+.hero h1{font:800 clamp(2rem,8.5vw,3.8rem)/1.05 var(--display);margin-bottom:1rem;text-shadow:0 0 24px color-mix(in srgb,var(--c3) 55%,transparent)}
+.tag{font-size:clamp(1.25rem,3.6vw,1.65rem);font-weight:700;line-height:1.3;margin-bottom:.75rem;max-width:22ch}
+.sub{color:var(--mute);max-width:36rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:2.9rem;padding:.55rem 1.3rem;border-radius:.3rem;font:700 1rem var(--body);text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer}
+.btn.pri{background:var(--acc);color:var(--on-acc);border-color:var(--acc);box-shadow:0 0 16px color-mix(in srgb,var(--acc) 45%,transparent)}
+.btn:hover{transform:translateY(-2px)}
+.btn.sm{min-height:2.4rem;padding:.3rem 1rem;font-size:.92rem}
+.btn.ghost{border-color:var(--line);color:var(--mute);border-style:dashed}
+
+.pads{background:var(--surface);border:1px solid var(--line);border-radius:.4rem;padding:1.1rem;max-width:22rem;box-shadow:0 0 28px color-mix(in srgb,var(--c4) 25%,transparent);width:100%;justify-self:center}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem}
+.pad{aspect-ratio:1;border-radius:.25rem;border:2px solid var(--c);background:color-mix(in srgb,var(--c) 30%,var(--surface));cursor:pointer;padding:0;transition:transform .08s,box-shadow .15s,background .15s}
+.pad.on{background:var(--c);transform:scale(.93);box-shadow:0 0 22px var(--c)}
+.pads p{font-size:.9rem;color:var(--mute);margin:.9rem 0 0}
+@media (prefers-reduced-motion:no-preference){
+  .pad{animation:pop .5s backwards;animation-delay:calc(var(--i) * 35ms)}
+  @keyframes pop{from{transform:scale(.4);opacity:0}}
+}
+@media (prefers-reduced-motion:reduce){.pad,.btn{transition:none}.btn:hover{transform:none}}
+
+.about p{max-width:40rem}
+.cards{display:grid;gap:1.25rem}
+@media (min-width:760px){.cards{grid-template-columns:1fr 1fr}.cards .feat{grid-column:1/-1}}
+.card{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:.3rem;box-shadow:0 0 18px color-mix(in srgb,var(--c) 18%,transparent);padding:1.4rem;display:flex;flex-direction:column}
+.ctx{display:inline-block;align-self:flex-start;background:var(--chip);border-radius:99px;font-size:.85rem;font-weight:500;padding:.15rem .8rem;margin-bottom:.8rem}
+.card p{color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin:.2rem 0 1.1rem}
+.chips li{background:var(--chip);border-radius:.4rem;padding:.1rem .6rem;font-size:.88rem}
+.card .btns{margin-top:auto}
+
+.tl{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:3px solid var(--c3)}
+.tl li{position:relative;margin-bottom:1.6rem;max-width:40rem}
+.tl li::before{content:"";position:absolute;left:calc(-1.4rem - 8px);top:.45rem;width:13px;height:13px;border-radius:50%;background:var(--c2);border:3px solid var(--bg)}
+.tl .when{color:var(--mute);font-size:.92rem;margin:0}
+.tl p:last-child{color:var(--mute);margin:.3rem 0 0}
+.lead{color:var(--mute);max-width:38rem;margin-bottom:1.8rem}
+
+.skills{display:grid;gap:1.4rem}
+@media (min-width:700px){.skills{grid-template-columns:repeat(3,1fr)}}
+.skills h3{margin-bottom:.6rem}
+.skills .chips{margin:0}
+.certs{list-style:none;padding:0;margin:0;max-width:44rem}
+.certs li{padding:.7rem 0;border-bottom:1px solid var(--line)}
+.certs span{color:var(--mute);display:block;font-size:.93rem}
+.certs li{display:flex;gap:1rem;align-items:center}
+.ths{flex:none;min-width:5.5rem}
+.ct{min-width:0}
+.th{display:block;padding:0;width:5.5rem;height:4rem;overflow:hidden;border:2px solid var(--line);border-radius:.3rem;background:var(--surface);cursor:pointer}
+.th:hover{border-color:var(--acc)}
+.th img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+dialog{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:.4rem;padding:1rem;width:min(96vw,60rem);max-height:94vh;overflow:auto;margin:auto}
+dialog::backdrop{background:rgba(5,6,12,.82)}
+dialog img{display:block;max-width:100%;max-height:70vh;width:auto;margin:.8rem auto 0;border-radius:.2rem}
+dialog p{margin:.8rem 0 0;color:var(--mute);font-size:.95rem;text-align:center}
+
+.contact{background:var(--surface);border-top:1px solid var(--line)}
+.contact p{max-width:36rem}
+footer{padding:1.6rem 0;color:var(--mute);font-size:.9rem}
+
+/* responsive layers: phone, tablet, laptop, desktop */
+img{max-width:100%;height:auto}
+.repos{grid-template-columns:1fr}
+.repos>p{grid-column:1/-1}
+@media (min-width:600px){.repos{grid-template-columns:repeat(2,1fr)}.skills{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){.wrap{width:min(100% - 4rem,70rem)}section{padding:5rem 0}.hero{padding:4.5rem 0 5.5rem}.repos{grid-template-columns:repeat(3,1fr)}.skills{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:1440px){body{font-size:1.125rem}.wrap{width:min(100% - 6rem,80rem)}.hero h1{font-size:4rem}.pads{max-width:26rem}}
+@media (min-width:1920px){.wrap{width:88rem}}
+@media (max-width:560px){
+  html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 112px)}
+  .nav .wrap{flex-wrap:wrap;padding:.35rem 0;row-gap:.2rem}
+  .nav nav{width:100%}
+  .nav ul{justify-content:space-between;gap:.5rem}
+  .nav ul a{font-size:.9rem}
+}
+@media (max-width:380px){
+  .wrap{width:calc(100% - 1.5rem)}
+  .btns .btn{width:100%}
+  .th{width:4.5rem;height:3.4rem}.ths{min-width:4.5rem}.certs li{gap:.7rem}
+}
+@media (max-height:500px) and (orientation:landscape){.hero{padding:1.5rem 0 2rem}section{padding:2.5rem 0}}
+@media (hover:none){.btn:hover{transform:none}}
+@media (pointer:coarse){.nav ul a{min-height:2.75rem;display:inline-flex;align-items:center}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Taha Imran</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li class="opt"><a href="#about">About</a></li>
+        <li class="opt"><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="theme" type="button" aria-label="Switch between light and dark mode">Theme</button></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="stripe" aria-hidden="true"></div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Taha Imran</h1>
+      <p class="tag">CS student who builds fast and talks to people.</p>
+      <p class="sub">BSCS student at Indus University in Karachi. I build in hackathons, lead teams, and have spent 9+ months talking to customers every day. I’m looking for a software internship.</p>
+      <div class="btns">
+        <a class="btn pri" href="#projects">View projects</a>
+        <a class="btn" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <div class="pads">
+      <div class="grid" id="grid" role="group" aria-label="Sixteen musical pads"></div>
+      <p>A tiny nod to Karachi Loop: tap the pads to play notes. Sound starts only when you tap.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>I’m a BSCS student at Indus University in Karachi, two semesters into a 2025–2029 degree. In 2026 I took part in two hackathons: I led a team at the Alibaba Cloud AI Hackathon Pakistan regional round, and showed a live demo at DevFest Karachi.</p>
+    <p>Before that I spent 9+ months in customer-facing sales and lead generation, where I learned to listen first, handle objections and keep clean records. I like building things quickly, and I can explain them clearly to the person on the other end.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="cards">
+      <article class="card feat" style="--c:var(--c1)">
+        <span class="ctx">Team Lead · Alibaba Cloud AI Hackathon Pakistan 2026</span>
+        <h3>Nexus Gaming: AI Gaming Assistant &amp; Platform</h3>
+        <p>Led a team at the Karachi Regional Round and demoed at NASTP Karachi. We prototyped an AI gaming assistant that handles questions in both Urdu and English, using cloud-based AI models and Qoder. I also built the responsive dark-themed interface with game discovery grids, user dashboards and authentication forms.</p>
+        <ul class="chips" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>Cloud AI models</li><li>Qoder</li></ul>
+        <div class="btns">
+          <a class="btn pri sm" href="https://github.com/taha-git-10/Nexus-Gaming" target="_blank" rel="noopener">GitHub repo</a>
+          <button class="btn sm" type="button" data-src="certs/hackathon.jpg" data-cap="Certificate of Participation, Alibaba Cloud AI Hackathon Pakistan 2026">View certificate</button>
+          <!-- TODO: add live demo URL -->
+          <a class="btn ghost sm" href="#" data-todo title="Link coming soon">Live demo (coming soon)</a>
+        </div>
+      </article>
+      <article class="card" style="--c:var(--c2)">
+        <span class="ctx">DevFest Karachi 2026 hackathon</span>
+        <h3>Karachi Loop</h3>
+        <p>A browser music maker, shown as a live demo. A glowing pad grid plays Karachi street sounds like dhol, chai clinks and rickshaw horns, and a microphone loop recorder lets you layer your own. Tap, loop, share, all in a single file.</p>
+        <ul class="chips" aria-label="Technologies"><li>JavaScript</li><li>Tone.js</li></ul>
+        <div class="btns">
+          <a class="btn pri sm" href="https://github.com/taha-git-10/karachi-loop" target="_blank" rel="noopener">GitHub repo</a>
+          <a class="btn sm" href="https://karachi-loop.netlify.app" target="_blank" rel="noopener">Live demo</a>
+        </div>
+      </article>
+      <article class="card" style="--c:var(--c3)">
+        <span class="ctx">Personal project</span>
+        <h3>Vehicle Rental System</h3>
+        <p>A Java desktop app that automates renting and managing vehicles for both customers and admins. It applies the core OOP ideas: classes, objects, inheritance, encapsulation, polymorphism and abstraction.</p>
+        <ul class="chips" aria-label="Technologies"><li>Java</li><li>OOP</li></ul>
+        <div class="btns">
+          <a class="btn pri sm" href="https://github.com/taha-git-10/vehicle-rental-system" target="_blank" rel="noopener">GitHub repo</a>
+          <!-- TODO: add live demo URL -->
+          <a class="btn ghost sm" href="#" data-todo title="Link coming soon">Live demo (coming soon)</a>
+        </div>
+      </article>
+      <article class="card" style="--c:var(--c4)">
+        <span class="ctx">Personal project</span>
+        <h3>Supermarket Management System</h3>
+        <p>A C++ console app that simulates products, employees, customers and billing. It has a menu-driven interface, separate admin and customer roles, and authentication-based access control.</p>
+        <ul class="chips" aria-label="Technologies"><li>C++</li><li>OOP</li></ul>
+        <div class="btns">
+          <a class="btn pri sm" href="https://github.com/taha-git-10/supermarket-management-system" target="_blank" rel="noopener">GitHub repo</a>
+          <!-- TODO: add live demo URL -->
+          <a class="btn ghost sm" href="#" data-todo title="Link coming soon">Live demo (coming soon)</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="github">
+  <div class="wrap">
+    <h2>Latest from GitHub</h2>
+    <p class="lead">This list updates itself. When I publish a new public repository, it appears here without any change to this page.</p>
+    <div id="repos" class="cards repos" aria-live="polite"><p class="lead">Loading my latest repositories…</p></div>
+    <div class="btns"><a class="btn" href="https://github.com/taha-git-10?tab=repositories" target="_blank" rel="noopener">See all repositories on GitHub</a></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lead">An IT internship, and before it three sales and lead-generation roles that taught me how to talk to strangers, handle pushback and keep accurate records. I bring the same habits to team projects.</p>
+    <ol class="tl">
+      <li><h3>Intern, IT Department, Humera Industries</h3><p class="when">July 2026 to September 2026</p><p>Three-month internship in the IT department of a Karachi manufacturer. Gave computer technology support and worked on software upgrades and an ERP solution, with AI tools in mind to improve the company’s ERP system.</p><p><button class="btn sm" type="button" data-src="certs/letter.jpg" data-cap="Internship certificate from Humera Industries, July 2026 to September 2026">View internship letter</button></p></li>
+      <li><h3>Lead Generation Agent, TechDose</h3><p class="when">March 2025 to July 2025</p><p>Made outbound calls for a Medicare campaign, qualified prospects by eligibility, handled objections and kept accurate call records.</p></li>
+      <li><h3>Customer Engagement &amp; Lead Generation Agent, Zephyrus</h3><p class="when">December 2024 to February 2025</p><p>Turned conversations on Facebook Marketplace, Groups and Messenger into qualified leads.</p></li>
+      <li><h3>Sales Agent, IFlogics</h3><p class="when">August 2024 to November 2024</p><p>Made cold calls, scheduled appointments and converted prospects.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Programming</h3><ul class="chips"><li>C++</li><li>Java</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>OOP</li></ul></div>
+      <div><h3>Tools</h3><ul class="chips"><li>Tone.js</li><li>Git/GitHub</li><li>MS Word</li><li>MS Excel</li></ul></div>
+      <div><h3>Marketing and design</h3><ul class="chips"><li>Meta Ads basics</li><li>Shopify</li><li>Adobe Illustrator</li></ul></div>
+      <div><h3>Professional</h3><ul class="chips"><li>Customer communication</li><li>Lead generation</li><li>Team leadership</li><li>Time management</li></ul></div>
+      <div><h3>Languages</h3><ul class="chips"><li>English</li><li>Urdu</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="certificates">
+  <div class="wrap">
+    <h2>Certificates</h2>
+    <p class="lead">Tap a thumbnail to see the certificate full size.</p>
+    <ul class="certs">
+      <li><div class="ths"><button class="th" type="button" data-src="certs/hackathon.jpg" data-cap="Certificate of Participation, Alibaba Cloud AI Hackathon Pakistan 2026"><img src="certs/hackathon.jpg" alt="View the Alibaba Cloud AI Hackathon Pakistan 2026 certificate full size" loading="lazy"></button></div><div class="ct">Certificate of Participation, Alibaba Cloud AI Hackathon Pakistan 2026<span>Karachi Regional Technical Evaluation, presenting Nexus Gaming at NASTP Karachi, 3 October 2026</span></div></li>
+      <li><div class="ths"><button class="th" type="button" data-src="certs/linkedin.jpg" data-cap="LinkedIn Learning: Strategic Prompt Engineering, August 2026"><img src="certs/linkedin.jpg" alt="View the LinkedIn Learning certificate full size" loading="lazy"></button></div><div class="ct">Strategic Prompt Engineering: From Fundamentals to Expertise<span>LinkedIn Learning, August 2026</span></div></li>
+      <li><div class="ths"><button class="th" type="button" data-src="certs/cyber.jpg" data-cap="GEN_II: Cybersecurity in the Era of Digitalization, July 2026"><img src="certs/cyber.jpg" alt="View the cybersecurity workshop certificate full size" loading="lazy"></button></div><div class="ct">Cybersecurity in the Era of Digitalization (2-day training workshop)<span>Global Engineering Network for Innovation and Intelligence (GEN_II), July 2026</span></div></li>
+      <li><div class="ths"><button class="th" type="button" data-src="certs/ibm-course.jpg" data-cap="IBM via Coursera: Generative AI: Prompt Engineering Basics, July 2026"><img src="certs/ibm-course.jpg" alt="View the IBM Prompt Engineering Basics certificate full size" loading="lazy"></button></div><div class="ct">Generative AI: Prompt Engineering Basics<span>IBM via Coursera, July 2026. <a href="https://coursera.org/verify/RU3H5I4SARYT" target="_blank" rel="noopener">Verify</a></span></div></li>
+      <li><div class="ths"><button class="th" type="button" data-src="certs/ibm-badge.jpg" data-cap="IBM digital badge: Generative AI: Prompt Engineering, July 2026"><img src="certs/ibm-badge.jpg" alt="View the IBM digital badge full size" loading="lazy"></button></div><div class="ct">Generative AI: Prompt Engineering (IBM digital badge)<span>Issued by Coursera, July 2026. <a href="https://www.credly.com/badges/fc9e2751-ab33-4045-8025-917242b0043b" target="_blank" rel="noopener">Verify</a></span></div></li>
+      <li><div class="ths"><button class="th" type="button" data-src="certs/google.jpg" data-cap="Google via Coursera: AI Fundamentals, July 2026"><img src="certs/google.jpg" alt="View the Google AI Fundamentals certificate full size" loading="lazy"></button></div><div class="ct">AI Fundamentals<span>Google via Coursera, July 2026. <a href="https://coursera.org/verify/FE15IJ4PEUHF" target="_blank" rel="noopener">Verify</a></span></div></li>
+      <li><div class="ths"><button class="th" type="button" data-src="certs/navttc.jpg" data-cap="NAVTTC: Certificate in IT (Web Development), Grade A+, 2025"><img src="certs/navttc.jpg" alt="View the NAVTTC Web Development certificate full size" loading="lazy"></button></div><div class="ct">Certificate in IT (Web Development), Grade A+<span>NAVTTC / PM’s Youth Skills Development Program, Al-Kasib Institute of Technology, March to June 2025</span></div></li>
+      <li><div class="ths"><button class="th" type="button" data-src="certs/pftp.jpg" data-cap="Professional Freelancing Training Program: Data Science Course, May 2025"><img src="certs/pftp.jpg" alt="View the Data Science course certificate full size" loading="lazy"></button></div><div class="ct">Data Science Course (3-month online program)<span>Professional Freelancing Training Program, May 2025</span></div></li>
+      <li><div class="ths"><button class="th" type="button" data-src="certs/excel.jpg" data-cap="UniAthena with Cambridge International Qualifications: Basics of Excel Spreadsheet and Workbook, April 2025"><img src="certs/excel.jpg" alt="View the Excel basics certificate full size" loading="lazy"></button></div><div class="ct">Basics of Excel Spreadsheet &amp; Workbook<span>UniAthena with Cambridge International Qualifications, April 2025</span></div></li>
+      <li><div class="ths"><button class="th" type="button" data-src="certs/graphic.jpg" data-cap="Digital Skills Center: Graphic Designing, 1-month course, January 2025"><img src="certs/graphic.jpg" alt="View the Graphic Designing certificate full size" loading="lazy"></button></div><div class="ct">Graphic Designing (1-month course)<span>Digital Skills Center, January 2025</span></div></li>
+      <li><div class="ths" aria-hidden="true"></div><div class="ct">Shopify, and Social Media Marketing Basics (Meta Ads)<span>2024</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>I’m open to internships in software development. The fastest way to reach me is email, and I’m based in Karachi, Pakistan.</p>
+    <div class="btns">
+      <a class="btn pri" href="mailto:taha94309@gmail.com">Email me</a>
+      <a class="btn" href="https://github.com/taha-git-10" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/taha-imran-1411b5285" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" id="resume" href="Taha_Imran_Resume.pdf" target="_blank" rel="noopener" download="Taha_Imran_Resume.pdf">Download resume</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Taha Imran</div></footer>
+
+<dialog id="lb" aria-label="Certificate viewer"><button type="button" class="btn sm" id="lbx">Close</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+
+<script>
+(function(){
+  var grid=document.getElementById('grid');
+  var cols=['--c1','--c2','--c3','--c4'];
+  // C minor pentatonic spread across 16 pads, low at bottom row
+  var notes=[523.25,622.25,698.46,783.99,392.00,466.16,523.25,587.33,311.13,349.23,392.00,466.16,196.00,233.08,261.63,311.13];
+  var ctx=null;
+  function tone(f){
+    try{
+      if(!ctx){var AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;ctx=new AC();}
+      if(ctx.state==='suspended')ctx.resume();
+      var o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime;
+      o.type='triangle';o.frequency.value=f;
+      g.gain.setValueAtTime(0.0001,t);
+      g.gain.exponentialRampToValueAtTime(0.25,t+0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001,t+0.6);
+      o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+0.65);
+    }catch(e){}
+  }
+  notes.forEach(function(f,i){
+    var b=document.createElement('button');
+    b.type='button';b.className='pad';
+    b.style.setProperty('--c','var('+cols[i%4]+')');
+    b.style.setProperty('--i',i);
+    b.setAttribute('aria-label','Pad '+(i+1));
+    b.addEventListener('click',function(){
+      tone(f);b.classList.add('on');
+      setTimeout(function(){b.classList.remove('on');},220);
+    });
+    grid.appendChild(b);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-todo]'),function(a){
+    a.addEventListener('click',function(e){e.preventDefault();});
+  });
+  var lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
+  Array.prototype.forEach.call(document.querySelectorAll('[data-src]'),function(b){
+    b.addEventListener('click',function(){
+      var s=b.getAttribute('data-src'),c=b.getAttribute('data-cap');
+      if(!lb||typeof lb.showModal!=='function'){window.open(s,'_blank','noopener');return;}
+      lbi.src=s;lbi.alt=c;lbc.textContent=c;lb.showModal();
+    });
+  });
+  document.getElementById('lbx').addEventListener('click',function(){lb.close();});
+  lb.addEventListener('click',function(e){if(e.target===lb)lb.close();});
+  /* GitHub feed: new public repos appear automatically */
+  (function(){
+    var USER='taha-git-10',MAX=6,KEY='gh-repos-v1',TTL=600000;
+    var SKIP=['nexus-gaming','karachi-loop','vehicle-rental-system','supermarket-management-system','sunrise-pickle-paradise',USER];
+    var box=document.getElementById('repos');
+    function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e;}
+    function link(h,c,x){var a=el('a',c,x);a.href=h;a.target='_blank';a.rel='noopener';return a;}
+    function safe(u){return typeof u==='string'&&/^https:\/\//i.test(u);}
+    function when(d){try{return new Date(d).toLocaleDateString('en',{month:'short',year:'numeric'});}catch(e){return '';}}
+    function note(t){box.textContent='';box.appendChild(el('p','lead',t));}
+    function read(){try{return JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){return null;}}
+    function get(cb){
+      var c=read();if(c&&Date.now()-c.t<TTL)return cb(c.d);
+      fetch('https://api.github.com/users/'+USER+'/repos?per_page=100&sort=pushed',{headers:{Accept:'application/vnd.github+json'}})
+        .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+        .then(function(d){try{localStorage.setItem(KEY,JSON.stringify({t:Date.now(),d:d}));}catch(e){}cb(d);})
+        .catch(function(){cb(c?c.d:null);});
+    }
+    get(function(repos){
+      if(!Array.isArray(repos)){note('Could not load repositories right now. You can see them all on GitHub.');return;}
+      var by={};repos.forEach(function(r){by[r.name.toLowerCase()]=r;});
+      Array.prototype.forEach.call(document.querySelectorAll('.card a[data-todo]'),function(a){
+        var g=a.closest('.card').querySelector('a[href*="github.com/'+USER+'/"]');if(!g)return;
+        var r=by[g.getAttribute('href').split('/').pop().toLowerCase()];
+        if(r&&safe(r.homepage))a.replaceWith(link(r.homepage,'btn sm','Live demo'));
+      });
+      var list=repos.filter(function(r){
+        return !r.fork&&!r.archived&&!r.private&&SKIP.indexOf(r.name.toLowerCase())<0&&(r.topics||[]).indexOf('hide-from-portfolio')<0;
+      }).slice(0,MAX);
+      if(!list.length){note('New projects will appear here as soon as I publish them on GitHub.');return;}
+      box.textContent='';
+      list.forEach(function(r,i){
+        var c=el('article','card');c.style.setProperty('--c','var(--c'+(i%4+1)+')');
+        c.appendChild(el('span','ctx','Updated '+when(r.pushed_at)));
+        c.appendChild(el('h3',null,r.name));
+        c.appendChild(el('p',null,r.description||'No description yet. Open the repository to see the code.'));
+        var tags=[];if(r.language)tags.push(r.language);(r.topics||[]).slice(0,4).forEach(function(t){tags.push(t);});
+        if(tags.length){var u=el('ul','chips');u.setAttribute('aria-label','Language and topics');tags.forEach(function(t){u.appendChild(el('li',null,t));});c.appendChild(u);}
+        var b=el('div','btns');b.appendChild(link(r.html_url,'btn pri sm','GitHub repo'));
+        if(safe(r.homepage))b.appendChild(link(r.homepage,'btn sm','Live demo'));
+        c.appendChild(b);box.appendChild(c);
+      });
+    });
+  })();
+  var root=document.documentElement;
+  document.getElementById('theme').addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')!=='light';
+    root.setAttribute('data-theme',dark?'light':'dark');
+  });
+})();
+</script>
+</body>
+</html>
