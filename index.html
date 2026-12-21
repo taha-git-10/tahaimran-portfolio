@@ -104,6 +104,7 @@ header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;backgroun
 .certs span{color:var(--mute);display:block;font-size:.93rem}
 .certs li{display:flex;gap:1rem;align-items:center}
 .ths{flex:none;min-width:5.5rem}
+.demo{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:.3rem;background:#000;margin:0 0 1.1rem}
 .ct{min-width:0}
 .th{display:block;padding:0;width:5.5rem;height:4rem;overflow:hidden;border:2px solid var(--line);border-radius:.3rem;background:var(--surface);cursor:pointer}
 .th:hover{border-color:var(--acc)}
@@ -189,7 +190,7 @@ img{max-width:100%;height:auto}
 <section id="projects">
   <div class="wrap">
     <h2>Projects</h2>
-    <div class="cards">
+    <div class="cards" id="projectlist">
       <article class="card feat" style="--c:var(--c1)">
         <span class="ctx">Team Lead · Alibaba Cloud AI Hackathon Pakistan 2026</span>
         <h3>Nexus Gaming: AI Gaming Assistant &amp; Platform</h3>
@@ -206,6 +207,7 @@ img{max-width:100%;height:auto}
         <span class="ctx">DevFest Karachi 2026 hackathon</span>
         <h3>Karachi Loop</h3>
         <p>A browser music maker, shown as a live demo. A glowing pad grid plays Karachi street sounds like dhol, chai clinks and rickshaw horns, and a microphone loop recorder lets you layer your own. Tap, loop, share, all in a single file.</p>
+        <video class="demo" controls playsinline preload="none" poster="videos/karachi-loop-poster.jpg" aria-label="Karachi Loop promo video"><source src="videos/karachi-loop-promo.mp4" type="video/mp4"></video>
         <ul class="chips" aria-label="Technologies"><li>JavaScript</li><li>Tone.js</li></ul>
         <div class="btns">
           <a class="btn pri sm" href="https://github.com/taha-git-10/karachi-loop" target="_blank" rel="noopener">GitHub repo</a>
@@ -277,7 +279,7 @@ img{max-width:100%;height:auto}
   <div class="wrap">
     <h2>Certificates</h2>
     <p class="lead">Tap a thumbnail to see the certificate full size.</p>
-    <ul class="certs">
+    <ul class="certs" id="certlist">
       <li><div class="ths"><button class="th" type="button" data-src="certs/hackathon.jpg" data-cap="Certificate of Participation, Alibaba Cloud AI Hackathon Pakistan 2026"><img src="certs/hackathon.jpg" alt="View the Alibaba Cloud AI Hackathon Pakistan 2026 certificate full size" loading="lazy"></button></div><div class="ct">Certificate of Participation, Alibaba Cloud AI Hackathon Pakistan 2026<span>Karachi Regional Technical Evaluation, presenting Nexus Gaming at NASTP Karachi, 3 October 2026</span></div></li>
       <li><div class="ths"><button class="th" type="button" data-src="certs/linkedin.jpg" data-cap="LinkedIn Learning: Strategic Prompt Engineering, August 2026"><img src="certs/linkedin.jpg" alt="View the LinkedIn Learning certificate full size" loading="lazy"></button></div><div class="ct">Strategic Prompt Engineering: From Fundamentals to Expertise<span>LinkedIn Learning, August 2026</span></div></li>
       <li><div class="ths"><button class="th" type="button" data-src="certs/cyber.jpg" data-cap="GEN_II: Cybersecurity in the Era of Digitalization, July 2026"><img src="certs/cyber.jpg" alt="View the cybersecurity workshop certificate full size" loading="lazy"></button></div><div class="ct">Cybersecurity in the Era of Digitalization (2-day training workshop)<span>Global Engineering Network for Innovation and Intelligence (GEN_II), July 2026</span></div></li>
@@ -346,15 +348,49 @@ img{max-width:100%;height:auto}
     a.addEventListener('click',function(e){e.preventDefault();});
   });
   var lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
-  Array.prototype.forEach.call(document.querySelectorAll('[data-src]'),function(b){
-    b.addEventListener('click',function(){
-      var s=b.getAttribute('data-src'),c=b.getAttribute('data-cap');
-      if(!lb||typeof lb.showModal!=='function'){window.open(s,'_blank','noopener');return;}
-      lbi.src=s;lbi.alt=c;lbc.textContent=c;lb.showModal();
-    });
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('[data-src]');if(!b)return;
+    var s=b.getAttribute('data-src'),c=b.getAttribute('data-cap');
+    if(!lb||typeof lb.showModal!=='function'){window.open(s,'_blank','noopener');return;}
+    lbi.src=s;lbi.alt=c;lbc.textContent=c;lb.showModal();
   });
   document.getElementById('lbx').addEventListener('click',function(){lb.close();});
   lb.addEventListener('click',function(e){if(e.target===lb)lb.close();});
+  /* New certificates: upload an image to the new-certs folder on GitHub, named
+     "YYYY-MM - Title - Issuer.jpg". It appears here without redeploying. */
+  (function(){
+    var URL_='https://api.github.com/repos/taha-git-10/tahaimran-portfolio/contents/new-certs',KEY='gh-certs-v1',TTL=600000;
+    var list=document.getElementById('certlist');
+    var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+    function read(){try{return JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){return null;}}
+    function show(files){
+      if(!Array.isArray(files))return;
+      var first=list.firstElementChild;
+      files.filter(function(f){return f.type==='file'&&/\.(jpe?g|png|webp)$/i.test(f.name)&&/^https:\/\//.test(f.download_url);})
+        .sort(function(a,b){return b.name.localeCompare(a.name);})
+        .forEach(function(f){
+          var parts=f.name.replace(/\.[^.]+$/,'').split(' - '),date='';
+          var m=/^(\d{4})-(\d{2})$/.exec(parts[0]);
+          if(m){parts.shift();date=(MONTHS[m[2]-1]||'')+' '+m[1];}
+          var title=parts.shift()||'Certificate';
+          var meta=[parts.join(' - '),date].filter(Boolean).join(', ');
+          var cap=meta?title+', '+meta:title;
+          var li=document.createElement('li');
+          li.innerHTML='<div class="ths"><button class="th" type="button"><img loading="lazy"></button></div><div class="ct"></div>';
+          var btn=li.querySelector('button'),img=li.querySelector('img'),ct=li.querySelector('.ct');
+          btn.setAttribute('data-src',f.download_url);btn.setAttribute('data-cap',cap);
+          img.src=f.download_url;img.alt='View the '+title+' certificate full size';
+          ct.textContent=title;
+          var sp=document.createElement('span');sp.textContent=meta;ct.appendChild(sp);
+          list.insertBefore(li,first);
+        });
+    }
+    var c=read();
+    if(c&&Date.now()-c.t<TTL){show(c.d);return;}
+    fetch(URL_).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+      .then(function(d){try{localStorage.setItem(KEY,JSON.stringify({t:Date.now(),d:d}));}catch(e){}show(d);})
+      .catch(function(){if(c)show(c.d);});
+  })();
   /* GitHub feed: new public repos appear automatically */
   (function(){
     var USER='taha-git-10',MAX=6,KEY='gh-repos-v1',TTL=600000;
@@ -373,6 +409,17 @@ img{max-width:100%;height:auto}
         .then(function(d){try{localStorage.setItem(KEY,JSON.stringify({t:Date.now(),d:d}));}catch(e){}cb(d);})
         .catch(function(){cb(c?c.d:null);});
     }
+    function card(r,i,label){
+        var c=el('article','card');c.style.setProperty('--c','var(--c'+(i%4+1)+')');
+        c.appendChild(el('span','ctx',label));
+        c.appendChild(el('h3',null,r.name));
+        c.appendChild(el('p',null,r.description||'No description yet. Open the repository to see the code.'));
+        var tags=[];if(r.language)tags.push(r.language);(r.topics||[]).slice(0,4).forEach(function(t){tags.push(t);});
+        if(tags.length){var u=el('ul','chips');u.setAttribute('aria-label','Language and topics');tags.forEach(function(t){u.appendChild(el('li',null,t));});c.appendChild(u);}
+        var b=el('div','btns');b.appendChild(link(r.html_url,'btn pri sm','GitHub repo'));
+        if(safe(r.homepage))b.appendChild(link(r.homepage,'btn sm','Live demo'));
+        c.appendChild(b);return c;
+    }
     get(function(repos){
       if(!Array.isArray(repos)){note('Could not load repositories right now. You can see them all on GitHub.');return;}
       var by={};repos.forEach(function(r){by[r.name.toLowerCase()]=r;});
@@ -383,20 +430,16 @@ img{max-width:100%;height:auto}
       });
       var list=repos.filter(function(r){
         return !r.fork&&!r.archived&&!r.private&&SKIP.indexOf(r.name.toLowerCase())<0&&(r.topics||[]).indexOf('hide-from-portfolio')<0;
-      }).slice(0,MAX);
+      });
+      /* every new public repo also becomes a project card, except this site itself */
+      var projects=document.getElementById('projectlist');
+      list.filter(function(r){return r.name.toLowerCase()!=='tahaimran-portfolio';}).forEach(function(r,i){
+        projects.appendChild(card(r,i,'Personal project'));
+      });
+      list=list.slice(0,MAX);
       if(!list.length){note('New projects will appear here as soon as I publish them on GitHub.');return;}
       box.textContent='';
-      list.forEach(function(r,i){
-        var c=el('article','card');c.style.setProperty('--c','var(--c'+(i%4+1)+')');
-        c.appendChild(el('span','ctx','Updated '+when(r.pushed_at)));
-        c.appendChild(el('h3',null,r.name));
-        c.appendChild(el('p',null,r.description||'No description yet. Open the repository to see the code.'));
-        var tags=[];if(r.language)tags.push(r.language);(r.topics||[]).slice(0,4).forEach(function(t){tags.push(t);});
-        if(tags.length){var u=el('ul','chips');u.setAttribute('aria-label','Language and topics');tags.forEach(function(t){u.appendChild(el('li',null,t));});c.appendChild(u);}
-        var b=el('div','btns');b.appendChild(link(r.html_url,'btn pri sm','GitHub repo'));
-        if(safe(r.homepage))b.appendChild(link(r.homepage,'btn sm','Live demo'));
-        c.appendChild(b);box.appendChild(c);
-      });
+      list.forEach(function(r,i){box.appendChild(card(r,i,'Updated '+when(r.pushed_at)));});
     });
   })();
   var root=document.documentElement;
@@ -406,5 +449,6 @@ img{max-width:100%;height:auto}
   });
 })();
 </script>
+<script src="sync.js"></script>
 </body>
 </html>

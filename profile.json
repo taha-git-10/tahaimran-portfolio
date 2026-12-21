@@ -1,0 +1,135 @@
+{
+  "name": "Taha Imran",
+  "contact": "Karachi, Pakistan | 0332-3278062 | taha94309@gmail.com",
+  "links": [
+    "linkedin.com/in/taha-imran-1411b5285",
+    "github.com/taha-git-10"
+  ],
+  "summary": "BSCS student at Indus University (2nd semester completed) with hands-on project experience in C++, Java, and JavaScript, including two hackathon entries in 2026 (DevFest Karachi and Alibaba Cloud AI Hackathon Pakistan, where I led a team). I also bring 9+ months of outbound sales and lead-generation experience, which gives me strong communication and customer-handling skills. I am looking for an internship where I can apply my technical skills and keep learning.",
+  "experience": [
+    {
+      "title": "Intern, IT Department",
+      "company": "Humera Industries",
+      "start": "July 2026",
+      "end": "September 2026",
+      "summary": "Three-month internship in the IT department of a Karachi manufacturer. Gave computer technology support and worked on software upgrades and an ERP solution, with AI tools in mind to improve the company’s ERP system.",
+      "bullets": [
+        "Gave computer technology support in the IT department of a Karachi manufacturer.",
+        "Worked on software upgrades and an ERP solution, with AI tools in mind to improve the company’s ERP system."
+      ],
+      "letter": "certs/letter.jpg"
+    },
+    {
+      "title": "Lead Generation Agent",
+      "company": "TechDose",
+      "start": "March 2025",
+      "end": "July 2025",
+      "summary": "Made outbound calls for a Medicare campaign, qualified prospects by eligibility, handled objections and kept accurate call records.",
+      "bullets": [
+        "Made outbound calls to senior citizens and people with chronic pain or mobility issues for a Medicare campaign, qualifying prospects by eligibility.",
+        "Explained Medicare-covered brace solutions and generated qualified leads for medical support services.",
+        "Handled objections professionally and kept accurate records of each call."
+      ]
+    },
+    {
+      "title": "Customer Engagement & Lead Generation Agent",
+      "company": "Zephyrus",
+      "start": "December 2024",
+      "end": "February 2025",
+      "summary": "Turned conversations on Facebook Marketplace, Groups and Messenger into qualified leads.",
+      "bullets": [
+        "Engaged prospects on Facebook Marketplace, Groups, and Messenger for a duct cleaning campaign.",
+        "Responded to inquiries, started conversations, and converted them into qualified leads."
+      ]
+    },
+    {
+      "title": "Sales Agent",
+      "company": "IFlogics",
+      "start": "August 2024",
+      "end": "November 2024",
+      "summary": "Made cold calls, scheduled appointments and converted prospects.",
+      "bullets": [
+        "Made outbound cold calls to promote duct cleaning services and identify customer needs.",
+        "Scheduled appointments and converted prospects into potential customers."
+      ]
+    }
+  ],
+  "education": [
+    "BS Computer Science, Indus University, Karachi | 2025-2029",
+    "Higher Secondary (Pre-Medical), Govt. Comprehensive Higher Secondary School for Boys, Karachi | 2024",
+    "Secondary (Pre-Medical), Mama Baby Care School, Karachi | 2021"
+  ],
+  "projects": [
+    {
+      "name": "Nexus Gaming: AI Gaming Assistant & Platform | Team Lead | Alibaba Cloud AI Hackathon Pakistan 2026",
+      "bullets": [
+        "Led a team to design and prototype an AI gaming assistant supporting queries in Urdu and English, using cloud-based AI models and Qoder.",
+        "Built a responsive dark-themed interface with game discovery grids, user dashboards and authentication forms using HTML and CSS.",
+        "Delivered a functional regional demo at NASTP Karachi.",
+        "GitHub: github.com/taha-git-10/Nexus-Gaming"
+      ]
+    },
+    {
+      "name": "Karachi Loop | Tone.js, JavaScript | DevFest Karachi 2026",
+      "bullets": [
+        "Built a single-file pad sequencer and microphone loop recorder, presented as a live demo.",
+        "GitHub: github.com/taha-git-10/karachi-loop"
+      ]
+    },
+    {
+      "name": "Supermarket Management System | C++",
+      "bullets": [
+        "Developed a console application for products, employees, customers and billing, with role-based access control.",
+        "GitHub: github.com/taha-git-10/supermarket-management-system"
+      ]
+    },
+    {
+      "name": "Vehicle Rental System | Java, OOP",
+      "bullets": [
+        "Built a Java desktop application to automate renting and managing vehicles, applying OOP principles.",
+        "GitHub: github.com/taha-git-10/vehicle-rental-system"
+      ]
+    }
+  ],
+  "certificates": [
+    "Strategic Prompt Engineering: From Fundamentals to Expertise | LinkedIn Learning | Aug 2026",
+    "Prompt Engineering for Generative AI: Build Better AI Prompts | IBM (via Coursera) | Jul 2026",
+    "AI Fundamentals | Google (via Coursera) | Jul 2026",
+    "Certificate in IT (Web Development), Grade A+ | NAVTTC, Al-Kasib Institute of Technology | Mar 2025 - Jun 2025",
+    "Basics of Excel Spreadsheet & Workbook | UniAthena with Cambridge International Qualifications | Apr 2025",
+    "Graphic Design Basics (Adobe Illustrator) | 2024",
+    "Shopify | 2024",
+    "Social Media Marketing Basics (Meta Ads) | 2024"
+  ],
+  "skills": {
+    "Programming": [
+      "C++",
+      "Java",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "OOP"
+    ],
+    "Tools": [
+      "Tone.js",
+      "Git/GitHub",
+      "MS Word",
+      "MS Excel"
+    ],
+    "Marketing and design": [
+      "Meta Ads basics",
+      "Shopify",
+      "Adobe Illustrator"
+    ],
+    "Professional": [
+      "Customer communication",
+      "Lead generation",
+      "Team leadership",
+      "Time management"
+    ],
+    "Languages": [
+      "English",
+      "Urdu"
+    ]
+  }
+}
